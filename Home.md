@@ -14,3 +14,7 @@ Biblioteca para acesso a web
 
 Depois de adicionar uma dependência é preciso sincronizar o projeto.
 
+## Android Studio
+
+Your anti-virus program might be impacting your build performance. Android Studio checked the following directories: C:\Users\Francisci\AppData\Local\Android\Sdk C:\Users\Francisci\.gradle C:\Users\Francisci\AndroidStudioProjects\ProjetoAgata C:\Users\Francisci\.AndroidStudio3.5\system
+
